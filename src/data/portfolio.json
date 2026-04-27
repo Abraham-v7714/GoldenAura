@@ -1,0 +1,65 @@
+{
+  "stories": [
+    {
+      "id": "sai-aishwarya",
+      "slug": "sai-aishwarya",
+      "title": "Sai & Aishwarya",
+      "location": "Udaipur, Rajasthan",
+      "coverImage": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=2069&auto=format&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=2069&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2070&auto=format&fit=crop"
+      ]
+    },
+    {
+      "id": "rohan-meera",
+      "slug": "rohan-meera",
+      "title": "Rohan & Meera",
+      "location": "Lake Como, Italy",
+      "coverImage": "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2070&auto=format&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1537633552985-df8429e8048b?q=80&w=2070&auto=format&fit=crop"
+      ]
+    }
+  ],
+  "photography": [
+    {
+      "id": "photo-1",
+      "category": "Signature",
+      "imageUrl": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=2069&auto=format&fit=crop",
+      "title": "The Golden Hour",
+      "aspectRatio": "portrait"
+    },
+    {
+      "id": "photo-2",
+      "category": "Intimate",
+      "imageUrl": "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2070&auto=format&fit=crop",
+      "title": "Whispers",
+      "aspectRatio": "landscape"
+    },
+    {
+      "id": "photo-3",
+      "category": "Love Stories",
+      "imageUrl": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?q=80&w=2070&auto=format&fit=crop",
+      "title": "Together",
+      "aspectRatio": "portrait"
+    },
+    {
+      "id": "photo-4",
+      "category": "Bride's Odyssey",
+      "imageUrl": "https://images.unsplash.com/photo-1544078751-58fee2d8a03b?q=80&w=2070&auto=format&fit=crop",
+      "title": "The Look",
+      "aspectRatio": "square"
+    }
+  ],
+  "films": [
+    {
+      "id": "film-1",
+      "title": "Eternity in a Moment",
+      "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=2069&auto=format&fit=crop",
+      "description": "A love story spanning continents."
+    }
+  ]
+}
